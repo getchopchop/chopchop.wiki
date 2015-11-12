@@ -98,3 +98,6 @@ Notice we are using two separate groups for triggers and target elements. This i
 
 ## Examples
 Examples are available with the demo folder of chopchop.
+
+## Thoughts for future
+- Should we assume action is toggle unless otherwise stated?
