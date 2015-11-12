@@ -116,4 +116,5 @@ Notice we are using two separate groups for triggers and target elements. This i
 Examples are available with the demo folder of chopchop.
 
 ## Thoughts for future
+- How to activate toggles may change.
 - Should we assume action is toggle unless otherwise stated?
