@@ -67,11 +67,14 @@ The `data-toggle-group` requires a unique value that is applied to several items
 
 An example of an accordion using toggle group is:
 
-```
+```html
 <h3 data-toggle-action="toggle" data-toggle="content-box-1" data-toggle-group="content-boxes-triggers">A target title</h3>
 <div data-toggle-id="content-box-1" data-toggle-group="content-boxes">This is some content that is toggled.</div>
 <h3 data-toggle-action="toggle" data-toggle="content-box-2" data-toggle-group="content-boxes-triggers">A target title</h3>
 <div data-toggle-id="content-box-2" data-toggle-group="content-boxes">This is some content that is toggled.</div>
 ```
 
-Notice the group is applied to both the titles and content with different values.
+Notice we are using two separate groups for triggers and target elements. This is because only one `.is-active` class available for each group. We need both the trigger and target element to be activated so require separate groups.
+
+## Examples
+Examples are available with the demo folder of chopchop.
