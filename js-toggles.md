@@ -118,3 +118,4 @@ Examples are available with the demo folder of chopchop.
 ## Thoughts for future
 - How to activate toggles may change.
 - Should we assume action is toggle unless otherwise stated?
+- Add a layer to simplify tabs and accordions.
