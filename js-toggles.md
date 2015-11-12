@@ -67,9 +67,17 @@ This should be placed on the trigger. It should reference the `data-toggle-id` y
 ### data-toggle-activate
 *This data attribute is not required but one of the following are for a toggle to work – `data-toggle`, `data-toggle-activate` or `data-toggle-deactivate`.*
 
-This should be placed on the trigger. It should reference the `data-toggle-id` you wish to activate. You can place multiple ids in this attribute by comma separating them. For example `data-toggle-activate="content-box"` or `data-toggle-activate="modal, overlay"`.
+This can be place on either triggers or target elements. It should reference the `data-toggle-id` you wish to activate. You can place multiple ids in this attribute by comma separating them. For example `data-toggle-activate="content-box"` or `data-toggle-activate="modal, overlay"`.
 
 Toggle activate will only apply the `.is-active` class. If the trigger is pressed again it will not remove the `.is-active` class.
+
+Toggle activate allows you to cascade the activation of target elements. They can be place on either triggers or target elements. If placed on a target element, once that is activated (via a trigger) it will also activate anything inside this tag. An example of this is:
+
+```html
+<h3 data-toggle-action="toggle" data-toggle="content-box">A target title</h3>
+<div data-toggle-id="content-box" data-toggle-activate="another-content-box">This is some content that is toggled.</div>
+<div data-toggle-id="another-content-box">This is some content that is toggled.</div>
+```
 
 ### data-toggle-deactivate
 *This data attribute is not required but one of the following are for a toggle to work – `data-toggle`, `data-toggle-activate` or `data-toggle-deactivate`.*
@@ -77,6 +85,14 @@ Toggle activate will only apply the `.is-active` class. If the trigger is presse
 This should be placed on the trigger. It should reference the `data-toggle-id` you wish to toggle. You can place multiple ids in this attribute by comma separating them. For example `data-toggle-deactivate ="content-box"` or `data-toggle-deactivate ="modal, overlay"`.
 
 Toggle deactivate will only remove the `.is-active` class. If the trigger is pressed again it will not add the ‘`.is-active` class.
+
+Toggle deactivate allows you to cascade the activation of target elements. They can be place on either triggers or target elements. If placed on a target element, once that is deactivate (via a trigger) it will also deactivate anything inside this tag. An example of this is:
+
+```html
+<h3 data-toggle-action="toggle" data-toggle="content-box">A target title</h3>
+<div data-toggle-id="content-box" data-toggle-deactivate="another-content-box">This is some content that is toggled.</div>
+<div data-toggle-id="another-content-box">This is some content that is toggled.</div>
+```
 
 ### data-toggle-group
 Groups are used when you want to toggle the `.is-active` class across multiple elements. Groups only allow one element to be active at a time.
