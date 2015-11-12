@@ -20,8 +20,10 @@ Toggles will add or remove a class of `.is-active` to both the trigger and the t
 
 Here is the most basic example using a toggle. This example will toggle the `.is-active` class on the trigger and target element element when the target is pressed.
 
-'' <h3 data-toggle-action="toggle" data-toggle="content-box">A target title</h3>
-'' <div data-toggle-id="content-box">This is some content that is toggled.</div>
+```
+<h3 data-toggle-action="toggle" data-toggle="content-box">A target title</h3>
+<div data-toggle-id="content-box">This is some content that is toggled.</div>
+```
 
 ## Options
 ### Options for targets
@@ -65,9 +67,11 @@ The `data-toggle-group` requires a unique value that is applied to several items
 
 An example of an accordion using toggle group is:
 
-'' <h3 data-toggle-action="toggle" data-toggle="content-box-1" data-toggle-group="content-boxes-triggers">A target title</h3>
-'' <div data-toggle-id="content-box-1" data-toggle-group="content-boxes">This is some content that is toggled.</div>
-'' <h3 data-toggle-action="toggle" data-toggle="content-box-2" data-toggle-group="content-boxes-triggers">A target title</h3>
-'' <div data-toggle-id="content-box-2" data-toggle-group="content-boxes">This is some content that is toggled.</div>
+```
+<h3 data-toggle-action="toggle" data-toggle="content-box-1" data-toggle-group="content-boxes-triggers">A target title</h3>
+<div data-toggle-id="content-box-1" data-toggle-group="content-boxes">This is some content that is toggled.</div>
+<h3 data-toggle-action="toggle" data-toggle="content-box-2" data-toggle-group="content-boxes-triggers">A target title</h3>
+<div data-toggle-id="content-box-2" data-toggle-group="content-boxes">This is some content that is toggled.</div>
+```
 
 Notice the group is applied to both the titles and content with different values.
