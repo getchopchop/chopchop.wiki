@@ -88,10 +88,10 @@ The `data-toggle-group` requires a unique value that is applied to at least 2 el
 An example of an accordion using toggle group is:
 
 ```html
-<h3 data-toggle-action="toggle" data-toggle="content-box-1" data-toggle-group="content-boxes-triggers">A target title</h3>
-<div data-toggle-id="content-box-1" data-toggle-group="content-boxes">This is some content that is toggled.</div>
-<h3 data-toggle-action="toggle" data-toggle="content-box-2" data-toggle-group="content-boxes-triggers">A target title</h3>
-<div data-toggle-id="content-box-2" data-toggle-group="content-boxes">This is some content that is toggled.</div>
+<h3 data-toggle-group="content-boxes-triggers" data-toggle-action="toggle" data-toggle="content-box-1">A target title</h3>
+<div data-toggle-group="content-boxes" data-toggle-id="content-box-1">This is some content that is toggled.</div>
+<h3 data-toggle-group="content-boxes-triggers" data-toggle-action="toggle" data-toggle="content-box-2">A target title</h3>
+<div data-toggle-group="content-boxes" data-toggle-id="content-box-2">This is some content that is toggled.</div>
 ```
 
 Notice we are using two separate groups for triggers and target elements. This is because groups only allow one element to have an `is-active` class. This means we need to treat triggers and target elements as separate groups so both have an `.is-active` class applied.
