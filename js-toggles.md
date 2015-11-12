@@ -74,7 +74,7 @@ Toggle activate will only apply the `.is-active` class. If the trigger is presse
 Toggle activate allows you to cascade the activation of target elements. They can be place on either triggers or target elements. If placed on a target element, once that is activated (via a trigger) it will also activate anything inside this tag. An example of this is:
 
 ```html
-<h3 data-toggle-action="toggle" data-toggle="content-box">A target title</h3>
+<h3 data-toggle-action="toggle" data-toggle-activate="content-box">A target title</h3>
 <div data-toggle-id="content-box" data-toggle-activate="another-content-box">This is some content that is toggled.</div>
 <div data-toggle-id="another-content-box">This is some content that is toggled.</div>
 ```
@@ -89,7 +89,7 @@ Toggle deactivate will only remove the `.is-active` class. If the trigger is pre
 Toggle deactivate allows you to cascade the activation of target elements. They can be place on either triggers or target elements. If placed on a target element, once that is deactivate (via a trigger) it will also deactivate anything inside this tag. An example of this is:
 
 ```html
-<h3 data-toggle-action="toggle" data-toggle="content-box">A target title</h3>
+<h3 data-toggle-action="toggle" data-toggle-activate="content-box">A target title</h3>
 <div data-toggle-id="content-box" data-toggle-deactivate="another-content-box">This is some content that is toggled.</div>
 <div data-toggle-id="another-content-box">This is some content that is toggled.</div>
 ```
