@@ -20,7 +20,7 @@ Toggles will add or remove a class of `.is-active` to both the trigger and the t
 
 Here is the most basic example using a toggle. This example will toggle the `.is-active` class on the trigger and target element element when the target is pressed.
 
-```
+```html
 <h3 data-toggle-action="toggle" data-toggle="content-box">A target title</h3>
 <div data-toggle-id="content-box">This is some content that is toggled.</div>
 ```
