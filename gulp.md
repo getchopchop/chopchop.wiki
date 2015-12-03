@@ -49,6 +49,7 @@ Standardised Gulpfile for all projects.
 * [gulp-clip-empty-files](https://www.npmjs.com/package/gulp-clip-empty-files)
 * [gulp-util](https://www.npmjs.com/package/gulp-util)
 * [gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps)
+* [gulp-changed](https://www.npmjs.com/package/gulp-changed)
 
 ## To Do
 * Sourcemaps optional (disabled by default)
