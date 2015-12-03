@@ -1,0 +1,59 @@
+# ChopChop's - Boilerplate gulpfile.js
+
+Standardised Gulpfile for all projects.
+
+## Features
+* Sass
+    * Compiling
+    * Autoprefixer
+    * Sourcemaps (if not `--production`)
+    * Minification (if `--production`)
+    * Combine Media Queries (if `--production`)
+* JS
+    * Compiling
+    * Sourcemaps (if not `--production`)
+    * JSHint Error Reporting
+    * Uglify (if `--production`)
+* Images
+    * Compiling
+    * Lossless Optimisation
+* Fonts
+    * Compiling
+* Bower
+    * Install components from the bower.json file
+* Browser Sync
+    * CSS Injecting
+    * JS Auto reload page
+
+## Setup
+1. Run `$ npm install` to install packages.
+
+## Once Setup
+* Run `$ npm run gulp` and start developing
+
+## Gulp Tasks
+* `$ npm run gulp` - Default task, builds assets, starts watching directories for changes.
+* `$ npm run development` - Rebuilds all assets (inc bower_components)
+* `$ npm run production` - Rebuilds all assets in production format (Minification etc).
+
+## Dependencies
+* [gulp](https://www.npmjs.com/package/gulp)
+* [gulp-sass](https://www.npmjs.com/package/gulp-sass)
+* [gulp-autoprefixer](https://www.npmjs.com/package/gulp-autoprefixer)
+* [gulp-jshint](https://www.npmjs.com/package/gulp-jshint)
+* [gulp-imagemin](https://www.npmjs.com/package/gulp-imagemin)
+* [gulp-minify-css](https://www.npmjs.com/package/gulp-minify-css)
+* [gulp-combine-mq](https://www.npmjs.com/package/gulp-combine-mq)
+* [gulp-uglify](https://www.npmjs.com/package/gulp-uglify)
+* [gulp-bower](https://www.npmjs.com/package/gulp-bower)
+* [gulp-clip-empty-files](https://www.npmjs.com/package/gulp-clip-empty-files)
+* [gulp-util](https://www.npmjs.com/package/gulp-util)
+* [gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps)
+
+## To Do
+* Sourcemaps optional (disabled by default)
+* JSHint optional (disabled by default)
+* Browser Sync (disabled by default)
+* Cache
+* Error Handling (Plumber)
+* Notifications (Error Details / Success) (Disabled by default)
