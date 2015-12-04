@@ -28,13 +28,14 @@ Standardised Gulpfile for all projects.
 ## Setup
 1. Run `$ npm install` to install packages.
 
-## Once Setup
-* Run `$ ./node_modules/.bin/gulp --name=<YOURNAME>` and start developing
-
 ## Gulp Tasks
 * `$ ./node_modules/.bin/gulp` - Default task, builds assets, starts watching directories for changes.
-* `$ ./node_modules/.bin/gulp build` - Rebuilds all assets (inc bower_components)
-* `$ ./node_modules/.bin/gulp build --production` - Rebuilds all assets in production format (Minification etc).
+* `$ ./node_modules/.bin/gulp build` - Rebuilds all assets (inc bower_components).
+* `$ ./node_modules/.bin/gulp watch` - starts watching directories for changes.
+
+### Task Options
+* `--name=<YOURNAME>` - sets you name for use with browser sync.
+* `--production` - minifies files, combines media queries, turns off sourcemaps.
 
 ## Dependencies
 * [gulp](https://www.npmjs.com/package/gulp)
