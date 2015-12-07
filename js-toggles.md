@@ -27,7 +27,7 @@ To use toggles you must include `chopchop.lib.js` to your page. You must then in
 Or, to initalise just the toggles:
 ```js
 (function() {
-    // Initialise all of chop chop
+    // Initialise just the toggles
     ChopChop.init({
         toggle: { 
             // Configuration options can go here
