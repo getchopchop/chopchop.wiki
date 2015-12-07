@@ -42,6 +42,7 @@ Standardised Gulpfile for all projects.
 * [gulp-sass](https://www.npmjs.com/package/gulp-sass)
 * [gulp-autoprefixer](https://www.npmjs.com/package/gulp-autoprefixer)
 * [gulp-jshint](https://www.npmjs.com/package/gulp-jshint)
+* [jshint](https://www.npmjs.com/package/jshint)
 * [gulp-imagemin](https://www.npmjs.com/package/gulp-imagemin)
 * [gulp-minify-css](https://www.npmjs.com/package/gulp-minify-css)
 * [gulp-combine-mq](https://www.npmjs.com/package/gulp-combine-mq)
@@ -53,9 +54,12 @@ Standardised Gulpfile for all projects.
 * [gulp-changed](https://www.npmjs.com/package/gulp-changed)
 
 ## To Do
-* Sourcemaps optional (disabled by default)
-* JSHint optional (disabled by default)
-* Browser Sync (disabled by default)
-* Cache
-* Error Handling (Plumber)
-* Notifications (Error Details / Success) (Disabled by default)
+* Features
+ * Cache
+ * Error Handling (Plumber)
+* Tasks
+ * `gulp` - linting, copying assets only
+ * `gulp --dev` - linting, copy assets only, browser sync, sourcemaps, 
+ * `gulp --production` - sass, smush and copy assets
+* Extras
+ * Notification on error with details (Line number etc)
