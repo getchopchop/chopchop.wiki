@@ -38,7 +38,7 @@ Or, to initalise just the toggles:
 
 ## Example
 
-```
+```html
 <a href="#" data-action="activate" data-target="modal-tab-1">Open modal tab 1</a>
 <a href="#" data-action="activate" data-target="modal-tab-2">Open modal tab 2</a>
 <a href="#" data-action="activate" data-target="modal-tab-3">Open modal tab 3</a>
