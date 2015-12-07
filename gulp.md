@@ -31,7 +31,7 @@ Standardised Gulpfile for all projects.
 ## Tasks (Can run these instead of Gulp Tasks to save using `./node_modules/.bin/`)
 * `npm run watch` - runs `./node_modules/.bin/gulp`
 * `npm run watch-dev` - runs `./node_modules/.bin/gulp --dev`
-* `npm run build-production` - `./node_modules/.bin/gulp build --production`
+* `npm run build-production` - runs `./node_modules/.bin/gulp build --production`
 
 ## Gulp Tasks
 * `./node_modules/.bin/gulp` - Default task, builds assets, starts watching directories for changes.
