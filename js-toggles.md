@@ -9,6 +9,6 @@ To use toggles you must include `chopchop.lib.js` to your page. You must then in
 
 ```js
 (function() {
-    var toggle = new ChopChop.Toggle('body');
+    ChopChop.init();
 })();
 ````
