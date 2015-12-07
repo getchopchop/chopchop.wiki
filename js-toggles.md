@@ -35,3 +35,26 @@ Or, to initalise just the toggles:
     });
 })();
 ```
+
+## Example
+
+```
+<a href="#" data-action="activate" data-target="modal-tab-1">Open modal tab 1</a>
+<a href="#" data-action="activate" data-target="modal-tab-2">Open modal tab 2</a>
+<a href="#" data-action="activate" data-target="modal-tab-3">Open modal tab 3</a>
+
+
+<div class="overlay" id="overlay" data-action="deactivate" data-target="modal"></div>
+
+<div class="modal" id="modal" data-cascade="overlay" data-action="deactivate" data-target="modal">
+    <div id="modal-tab-1" data-cascade="modal" data-group="modal-tabs">
+        Modal tab 1
+    </div>
+    <div id="modal-tab-2" data-cascade="modal" data-group="modal-tabs">
+        Modal tab 1
+    </div>
+    <div id="modal-tab-3" data-cascade="modal" data-group="modal-tabs">
+        Modal tab 1
+    </div>
+</div>
+```
