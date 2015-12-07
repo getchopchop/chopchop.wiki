@@ -8,8 +8,6 @@ During this document we will refer to triggers and target elements. Triggers are
 To use toggles you must include `chopchop.lib.js` to your page. You must then initiate it using the following code:
 
 ## Triggers
-
-Triggers:
  * `data-action`: a value of `activate`, `deactivate` or `toggle`. Toggle represents `activate` if the target is already deactivated and `deactivate` if the target is already activated.
  * `data-target`: the id of the element that the action specified in `data-action` should be applied to.
  * `data-trigger-on`: a value of `direct-only`, `indirect-only` or `both` (the default). If `direct-only` is specified, only direct clicks on the element itself (not on one of its parents) will trigger the action. Similarly, `indirect-only` will only cause this action to happen if the element is indirectly clicked (via one of its parents).
@@ -21,6 +19,19 @@ Triggers:
 ## How to initialise
 ```js
 (function() {
+    // Initialise all of chop chop
     ChopChop.init();
 })();
-````
+```
+
+Or, to initalise just the toggles:
+```js
+(function() {
+    // Initialise all of chop chop
+    ChopChop.init({
+        toggle: { 
+            // Configuration options can go here
+        }
+    });
+})();
+```
