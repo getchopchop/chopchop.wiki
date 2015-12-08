@@ -47,22 +47,22 @@ Or, to initalise just the toggles:
 
 ```html
 <div class="tabs">
-    <div class="is-active tabs__header" id="tab-header1" data-group="tabs" data-action="activate" data-target="tab-content1">
+    <div class="is-active tabs__header" id="tab-header1" data-group="tab-header" data-action="activate" data-target="tab-content1">
         <h3>Tab 1</h3>
     </div>
-    <div class="is-active tabs__body" id="tab-content1" data-group="tabs" data-cascade="tabs">
+    <div class="is-active tabs__body" id="tab-content1" data-group="tab-content" data-cascade="tab-header1">
         <p>tab 1 content</p>
     </div>
-    <div class="tabs__header" id="tab-header2" data-group="tabs" data-action="activate" data-target="tab-content2">
+    <div class="tabs__header" id="tab-header2" data-group="tab-header" data-action="activate" data-target="tab-content2">
         <h3>Tab 2</h3>
     </div>
-    <div class="tabs__body" id="tab-content2" data-group="tabs" data-cascade="tabs">
+    <div class="tabs__body" id="tab-content2" data-group="tab-content" data-cascade="tab-header2">
         <p>tab 2 content</p>
     </div>
-    <div class="tabs__header" id="tab-header3" data-group="tabs" data-action="activate" data-target="tab-content3">
+    <div class="tabs__header" id="tab-header3" data-group="tab-header" data-action="activate" data-target="tab-content3">
         <h3>Tab 3</h3>
     </div>
-    <div class="tabs__body" id="tab-content3" data-group="tabs" data-cascade="tabs">
+    <div class="tabs__body" id="tab-content3" data-group="tab-content" data-cascade="tab-header3">
         <p>tab 3 content</p>
     </div>
 </div>
