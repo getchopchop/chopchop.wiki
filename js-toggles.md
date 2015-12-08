@@ -53,16 +53,16 @@ Or, to initalise just the toggles:
     <div class="is-active tabs__body" id="tab-content1" data-group="tabs" data-cascade="tabs">
         <p>tab 1 content</p>
     </div>
-    <div class="is-active tabs__header" id="tab-header2" data-group="tabs" data-action="activate" data-target="tab-content2">
+    <div class="tabs__header" id="tab-header2" data-group="tabs" data-action="activate" data-target="tab-content2">
         <h3>Tab 2</h3>
     </div>
-    <div class="is-active tabs__body" id="tab-content2" data-group="tabs" data-cascade="tabs">
+    <div class="tabs__body" id="tab-content2" data-group="tabs" data-cascade="tabs">
         <p>tab 2 content</p>
     </div>
-    <div class="is-active tabs__header" id="tab-header3" data-group="tabs" data-action="activate" data-target="tab-content3">
+    <div class="tabs__header" id="tab-header3" data-group="tabs" data-action="activate" data-target="tab-content3">
         <h3>Tab 3</h3>
     </div>
-    <div class="is-active tabs__body" id="tab-content3" data-group="tabs" data-cascade="tabs">
+    <div class="tabs__body" id="tab-content3" data-group="tabs" data-cascade="tabs">
         <p>tab 3 content</p>
     </div>
 </div>
