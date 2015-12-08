@@ -36,7 +36,14 @@ Or, to initalise just the toggles:
 })();
 ```
 
-## Example
+## Simple Toggle Example
+
+```html
+<a data-action="toggle" data-target="moose" id="the-trigger">Trigger</a>
+<div id="moose" data-cascade="the-trigger">Content</div>
+```
+
+## Modal Example
 
 ```html
 <a href="#" data-action="activate" data-target="modal-tab-1">Open modal tab 1</a>
