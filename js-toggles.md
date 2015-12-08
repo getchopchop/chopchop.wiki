@@ -94,6 +94,20 @@ Markup is the same as tabs for the js to hook into. The classes are changed for 
 </div>
 ```
 
+## Drawer Example
+
+```html
+<a href="#" data-target="drawer-right" data-action="activate">Right drawer</a>
+
+<div class="overlay" id="overlay" data-action="deactivate" data-target="overlay" data-cascade-deactivate="drawer-right"></div>
+
+<div class="drawer drawer--right" id="drawer-right" data-cascade="overlay">
+    <div class="drawer__dialog">
+        DRAWER CONTENT
+    </div>
+</div>
+```
+
 ## Modal Example
 
 ```html
