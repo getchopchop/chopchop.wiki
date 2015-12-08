@@ -68,6 +68,32 @@ Or, to initalise just the toggles:
 </div>
 ```
 
+## Accordion Example
+Markup is the same as tabs for the js to hook into. The classes are changed for styling purposes only.
+
+```html
+<div class="accordion">
+    <div class="is-active accordion__header" id="accordion-header1" data-group="accordion-header" data-action="activate" data-target="accordion-content1">
+        <h3>Accordion 1</h3>
+    </div>
+    <div class="is-active tabs__body" id="accordion-content1" data-group="accordion-content" data-cascade="accordion-header1">
+        <p>accordion 1 content</p>
+    </div>
+    <div class="is-active accordion__header" id="accordion-header2" data-group="accordion-header" data-action="activate" data-target="accordion-content2">
+        <h3>Accordion 2</h3>
+    </div>
+    <div class="is-active tabs__body" id="accordion-content2" data-group="accordion-content" data-cascade="accordion-header2">
+        <p>accordion 2 content</p>
+    </div>
+    <div class="is-active accordion__header" id="accordion-header3" data-group="accordion-header" data-action="activate" data-target="accordion-content3">
+        <h3>Accordion 3</h3>
+    </div>
+    <div class="is-active tabs__body" id="accordion-content3" data-group="accordion-content" data-cascade="accordion-header3">
+        <p>accordion 3 content</p>
+    </div>
+</div>
+```
+
 ## Modal Example
 
 ```html
