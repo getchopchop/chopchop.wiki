@@ -2,19 +2,12 @@
 
 Toggles are a javascript library of `data-toggle` attributes that allow you to turn things on and off (or activate and deactivate). No CSS classes are required for the library to work. They can be used for accordions, tabs, modals, drawers and more bespoke integrations.
 
-During this document we will refer to triggers and target elements. Triggers are the elements that are interacted with, target elements are what they affect. For most examples triggers will be buttons and target elements will be the content.
+During this document we will refer to triggers and target elements. Triggers are the elements that are interacted with. Target elements are that they will affect. For most examples triggers will be buttons and target elements will be the content.
+
+When the target elements are activated, the class `is-active` is applied. Chop Chop supplies CSS for accordions, tabs, modals and drawers to display the content. More bespoke integrations will require custom CSS.
 
 ## How to use
 To use toggles you must include `chopchop.lib.js` to your page. You must then initiate it using the following code:
-
-## Triggers
- * `data-action`: a value of `activate`, `deactivate` or `toggle`. Toggle represents `activate` if the target is already deactivated and `deactivate` if the target is already activated.
- * `data-target`: the id of the element that the action specified in `data-action` should be applied to.
- * `data-trigger-on`: a value of `direct-only`, `indirect-only` or `both` (the default). If `direct-only` is specified, only direct clicks on the element itself (not on one of its parents) will trigger the action. Similarly, `indirect-only` will only cause this action to happen if the element is indirectly clicked (via one of its parents).
-
-## Target elements:
- * id: The unique identifier used in `data-target` on triggers
- * data-cascade: One ore multiple (comma-separated) ids of other elements that any actions performed on this element should be forwarded onto. An example usage could be a modal window also activating an overlay.
 
 ## How to initialise
 ```js
@@ -36,18 +29,15 @@ Or, to initalise just the toggles:
 })();
 ```
 
-## jQuery Hooks
-Here the example is pointing to a search div inside a modal element.
-```js
-// Activate
-jQuery('#modal-search').chopchop('toggle', 'activate');
+## Triggers
+Options available for triggers:
+ * `data-action`: a value of `activate`, `deactivate` or `toggle`. Toggle represents `activate` if the target is already deactivated and `deactivate` if the target is already activated.
+ * `data-target`: the id of target element that the action specified in `data-action` should be applied to.
+ * `data-trigger-on`: a value of `direct-only`, `indirect-only` or `both` (the default). If `direct-only` is specified, only direct clicks on the element itself (not on one of its children) will trigger the action. Similarly, `indirect-only` will only cause this action to happen if the element is indirectly clicked (via one of its children).
 
-// Deactivate
-jQuery('#modal-search').chopchop('toggle', 'deactivate');
-
-// Toggle
-jQuery('#modal-search').chopchop('toggle', 'toggle');
-```
+## Target elements:
+ * id: The unique identifier used in `data-target` on triggers
+ * data-cascade: One or multiple (comma-separated) ids of other elements that any actions performed on this element should be forwarded onto. An example usage could be a modal window also activating an overlay.
 
 ## Simple Toggle Example
 
@@ -142,4 +132,17 @@ Markup is the same as tabs for the js to hook into. The classes are changed for 
         Modal tab 1
     </div>
 </div>
+```
+
+## jQuery Hooks
+Here the example is pointing to a search div inside a modal element.
+```js
+// Activate
+jQuery('#modal-search').chopchop('toggle', 'activate');
+
+// Deactivate
+jQuery('#modal-search').chopchop('toggle', 'deactivate');
+
+// Toggle
+jQuery('#modal-search').chopchop('toggle', 'toggle');
 ```
