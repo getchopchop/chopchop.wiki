@@ -37,6 +37,7 @@ Or, to initalise just the toggles:
 ```
 
 ## jQuery Hooks
+Here the example is pointing to a search div inside a modal element.
 ```js
 // Activate
 jQuery('#modal-search').chopchop('toggle', 'activate');
