@@ -36,8 +36,8 @@ Options available for triggers:
  * `data-trigger-on`: a value of `direct-only`, `indirect-only` or `both` (the default). If `direct-only` is specified, only direct clicks on the element itself (not on one of its children) will trigger the action. Similarly, `indirect-only` will only cause this action to happen if the element is indirectly clicked (via one of its children).
 
 ## Target elements:
- * id: The unique identifier used in `data-target` on triggers
- * data-cascade: One or multiple (comma-separated) ids of other elements that any actions performed on this element should be forwarded onto. An example usage could be a modal window also activating an overlay.
+ * `id`: The unique identifier used in `data-target` on triggers
+ * `data-cascade`: One or multiple (comma-separated) ids of other elements that any actions performed on this element should be forwarded onto. An example usage could be a modal window also activating an overlay.
 
 ## Simple Toggle Example
 
