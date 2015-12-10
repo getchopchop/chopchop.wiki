@@ -130,3 +130,15 @@ Markup is the same as tabs for the js to hook into. The classes are changed for 
     </div>
 </div>
 ```
+
+## jQuery Hooks
+```js
+// Activate
+jQuery('#modal-search').chopchop('toggle', 'activate');
+
+// Deactivate
+jQuery('#modal-search').chopchop('toggle', 'deactivate');
+
+// Toggle
+jQuery('#modal-search').chopchop('toggle', 'toggle');
+```
