@@ -150,7 +150,7 @@ jQuery('#modal-search').chopchop('toggle', 'toggle');
 You can hook into actions to do other things. Us `chopchop:activate`, `chopchop:deactivate` to do this.
 
 ```js
-$(‘#modal’).on(‘chopchop:deactivate’, function() {
-    alert(‘Hello’);
+$('#modal').on('chopchop:deactivate', function() {
+    alert('Hello');
 });
 ```
