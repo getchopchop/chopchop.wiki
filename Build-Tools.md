@@ -58,3 +58,6 @@ Bower is a Front-End package manager.
 
 ## Features
 * Installs components from the bower.json file.
+
+## Dependencies
+* [bower](https://www.npmjs.com/package/bower)
