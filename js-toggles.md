@@ -36,7 +36,7 @@ Options available for triggers:
  * `data-cc-trigger-on`: a value of `direct-only`, `indirect-only` or `both` (the default). If `direct-only` is specified, only direct clicks on the element itself (not on one of its children) will trigger the action. Similarly, `indirect-only` will only cause this action to happen if the element is indirectly clicked (via one of its children).
 
 ## Target elements:
- * `id`: The unique identifier used in `data-target` on triggers
+ * `id`: The unique identifier used in `data-cc-target` on triggers
  * `data-cc-cascade`: One or multiple (comma-separated) ids of other elements that any actions performed on this element should be forwarded onto. An example usage could be a modal window also activating an overlay.
 
 ## Simple Toggle Example
@@ -62,7 +62,7 @@ Options available for triggers:
     <div class="tabs__body" id="tab-content2" data-cc-group="tab-content" data-cc-cascade="tab-header2">
         <p>tab 2 content</p>
     </div>
-    <div class="tabs__header" id="tab-header3" data-cc-group="tab-header" data-cc-action="activate" data-target="tab-content3">
+    <div class="tabs__header" id="tab-header3" data-cc-group="tab-header" data-cc-action="activate" data-cc-target="tab-content3">
         <h3>Tab 3</h3>
     </div>
     <div class="tabs__body" id="tab-content3" data-cc-group="tab-content" data-cc-cascade="tab-header3">
@@ -121,7 +121,7 @@ Markup is the same as tabs for the js to hook into. The classes are changed for 
 
 <div class="overlay" id="overlay" data-cc-action="deactivate" data-cc-target="modal"></div>
 
-<div class="modal" id="modal" data-cc-cascade="overlay" data-cc-action="deactivate" data-target="modal">
+<div class="modal" id="modal" data-cc-cascade="overlay" data-cc-action="deactivate" data-cc-target="modal">
     <div id="modal-tab-1" data-cc-cascade="modal" data-cc-group="modal-tabs">
         Modal tab 1
     </div>
