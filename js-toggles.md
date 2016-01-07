@@ -32,7 +32,7 @@ Or, to initalise just the toggles:
 ## Triggers
 Options available for triggers:
  * `data-cc-action`: a value of `activate`, `deactivate` or `toggle`. Toggle represents `activate` if the target is already deactivated and `deactivate` if the target is already activated.
- * `data-cc-target`: the id of target element that the action specified in `data-action` should be applied to.
+ * `data-cc-target`: the id of target element that the action specified in `data-cc-action` should be applied to.
  * `data-cc-trigger-on`: a value of `direct-only`, `indirect-only` or `both` (the default). If `direct-only` is specified, only direct clicks on the element itself (not on one of its children) will trigger the action. Similarly, `indirect-only` will only cause this action to happen if the element is indirectly clicked (via one of its children).
 
 ## Target elements:
@@ -82,7 +82,7 @@ Markup is the same as tabs for the js to hook into. The classes are changed for 
     <div class="is-active tabs__body" id="accordion-content1" data-cc-group="accordion-content" data-cc-cascade="accordion-header1">
         <p>accordion 1 content</p>
     </div>
-    <div class="is-active accordion__header" id="accordion-header2" data-cc-group="accordion-header" data-action="activate" data-target="accordion-content2">
+    <div class="is-active accordion__header" id="accordion-header2" data-cc-group="accordion-header" data-cc-action="activate" data-cc-target="accordion-content2">
         <h3>Accordion 2</h3>
     </div>
     <div class="is-active tabs__body" id="accordion-content2" data-cc-group="accordion-content" data-cc-cascade="accordion-header2">
