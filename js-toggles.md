@@ -82,7 +82,7 @@ Markup is the same as tabs for the js to hook into. The classes are changed for 
     <div class="is-active tabs__body" id="accordion-content1" data-cc-group="accordion-content" data-cc-cascade="accordion-header1">
         <p>accordion 1 content</p>
     </div>
-    <div class="is-active accordion__header" id="accordion-header2" data-group="accordion-header" data-action="activate" data-target="accordion-content2">
+    <div class="is-active accordion__header" id="accordion-header2" data-cc-group="accordion-header" data-action="activate" data-target="accordion-content2">
         <h3>Accordion 2</h3>
     </div>
     <div class="is-active tabs__body" id="accordion-content2" data-cc-group="accordion-content" data-cc-cascade="accordion-header2">
