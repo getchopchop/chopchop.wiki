@@ -1,6 +1,17 @@
+# Build Tools (General)
+
+## Setup
+1. Run `npm install` to install packages.
+
+## Tasks (Can run these instead of Gulp Tasks to save using `./node_modules/.bin/`)
+* `npm run watch` - runs `bower install && ./node_modules/.bin/gulp`
+* `npm run watch-dev` - runs `bower intall && ./node_modules/.bin/gulp --dev`
+* `npm run build` - runs `bower install && ./node_modules/.bin/gulp build`
+* `npm run build-production` - runs `bower install && ./node_modules/.bin/gulp build --production`
+
 # Gulp File
 
-Standardised Gulpfile for all projects.
+Standardised gulpfile.js for all projects.
 
 ## Features
 * Sass
@@ -19,24 +30,9 @@ Standardised Gulpfile for all projects.
  * Lossless Optimisation (if `--production`)
 * Fonts
  * Compiling
-* Bower
- * Install components from the bower.json file
 * Browser Sync
  * CSS Injecting
  * JS Auto reload page
-
-## Setup
-1. Run `npm install` to install packages.
-
-## Tasks (Can run these instead of Gulp Tasks to save using `./node_modules/.bin/`)
-* `npm run watch` - runs `./node_modules/.bin/gulp`
-* `npm run watch-dev` - runs `./node_modules/.bin/gulp --dev`
-* `npm run build-production` - runs `./node_modules/.bin/gulp build --production`
-
-### Task Options
-* `--name=<YOURNAME>` - sets you name for use with browser sync.
-* `--dev` - enables sourcemaps and browser-sync.
-* `--production` - minifies files (img, js, css) and combines media queries.
 
 ## Dependencies
 * [gulp](https://www.npmjs.com/package/gulp)
@@ -46,11 +42,10 @@ Standardised Gulpfile for all projects.
 * [gulp-clip-empty-files](https://www.npmjs.com/package/gulp-clip-empty-files)
 * [gulp-changed](https://www.npmjs.com/package/gulp-changed)
 * [gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps)
-* [gulp-bower](https://www.npmjs.com/package/gulp-bower)
 * [gulp-sass](https://www.npmjs.com/package/gulp-sass)
 * [gulp-autoprefixer](https://www.npmjs.com/package/gulp-autoprefixer)
 * [gulp-combine-mq](https://www.npmjs.com/package/gulp-combine-mq)
-* [gulp-minify-css](https://www.npmjs.com/package/gulp-minify-css)
+* [gulp-cssnano](https://www.npmjs.com/package/gulp-cssnano)
 * [jshint](https://www.npmjs.com/package/jshint)
 * [gulp-jshint](https://www.npmjs.com/package/gulp-jshint)
 * [gulp-uglify](https://www.npmjs.com/package/gulp-uglify)
@@ -58,3 +53,8 @@ Standardised Gulpfile for all projects.
 
 
 # Bower
+
+Bower is a Front-End package manager.
+
+## Features
+* Installs components from the bower.json file.
