@@ -43,7 +43,7 @@ Options available for triggers:
 
 ```html
 <a data-cc-action="toggle" data-cc-target="moose" id="the-cc-trigger">Trigger</a>
-<div id="moose" data-cc-cascade="the-trigger">Content</div>
+<div id="moose" data-cc-cascade="the-cc-trigger">Content</div>
 ```
 
 ## Tab Example
