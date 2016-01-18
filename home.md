@@ -1,4 +1,4 @@
-# Welcome to Chop Chop Docs.
+# Chop Chop Menu
 
 - [JavaScript toggles](js-toggles)
 - [Build Tools](build-tools)
@@ -28,7 +28,7 @@ Also we often find ourselves initially stuck when starting a new project. Questi
 
 We should be able to get going on a project irrespective of platform used or hosting setup. Front-end should be just that, we shouldn’t need to install Magento or WordPress in order to start a project. Moving the front-end experience away from the platform lowers the barrier to entry but this doesn’t mean we should ignore the platforms entirely. We will be looking to see how we can easily integrate this with WordPress and Magento soon.
 
-## Enter Chop Chop…
+***
 
 ### The aims of Chop Chop
 
@@ -49,6 +49,8 @@ A complete framework. We wanted to keep Chop Chop small.
 The modern web developer is now expected to know 9348 different program languages and syntaxes. We have selected a few technologies that help us build this site and will hopefully help you too.
 
 [Read more](http://chopchop.dredfern.dyn.iweb.co.uk/overview/toolkit)
+
+***
 
 ### The Roadmap
 
