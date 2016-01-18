@@ -17,17 +17,17 @@ Standardised gulpfile.js for all projects.
 * Sass
  * Compiling
  * Autoprefixer
- * Sourcemaps (if `--dev`)
- * Minification (if `--production`)
- * Combine Media Queries (if `--production`)
+ * Sourcemaps (if `npm run build`)
+ * Minification (if `npm run build-production`)
+ * Combine Media Queries (if `npm run build-production`)
 * JS
  * Compiling
- * Sourcemaps (if `--dev`)
+ * Sourcemaps (if `npm run build`)
  * JSHint Error Reporting
- * Uglify (if `--production`)
+ * Uglify (if `npm run build-production`)
 * Images
  * Compiling (only changed files)
- * Lossless Optimisation (if `--production`)
+ * Lossless Optimisation (if `npm run build-production`)
 * Fonts
  * Compiling
 * Browser Sync
