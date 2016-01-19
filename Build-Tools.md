@@ -4,10 +4,10 @@
 1. Run `npm install` to install packages.
 
 ## Tasks (Can run these instead of Gulp Tasks to save using `./node_modules/.bin/`)
-* `npm run watch` - runs `bower install && ./node_modules/.bin/gulp`
-* `npm run watch-dev` - runs `bower intall && ./node_modules/.bin/gulp --dev`
-* `npm run build` - runs `bower install && ./node_modules/.bin/gulp build`
-* `npm run build-production` - runs `bower install && ./node_modules/.bin/gulp build --production`
+* `./node_modules/.bin/gulp watch` - Watch for changes
+* `./node_modules/.bin/gulp --dev` - Watch for changes with dev tools enabled (sourcemaps, browser-sync etc)
+* `./node_modules/.bin/gulp build` - Build assets
+* `./node_modules/.bin/gulp build --production` - Build assets for production (Minified etc)
 
 # Gulp File
 
@@ -17,20 +17,20 @@ Standardised gulpfile.js for all projects.
 * Sass
  * Compiling
  * Autoprefixer
- * Sourcemaps (if `npm run build`)
- * Minification (if `npm run build-production`)
- * Combine Media Queries (if `npm run build-production`)
+ * Sourcemaps (if `./node_modules/.bin/gulp --dev`)
+ * Minification (if `./node_modules/.bin/gulp build --production`)
+ * Combine Media Queries (if `./node_modules/.bin/gulp build --production`)
 * JS
  * Compiling
- * Sourcemaps (if `npm run build`)
+ * Sourcemaps (if `./node_modules/.bin/gulp --dev`)
  * JSHint Error Reporting
- * Uglify (if `npm run build-production`)
+ * Uglify (if `./node_modules/.bin/gulp build --production`)
 * Images
  * Compiling (only changed files)
- * Lossless Optimisation (if `npm run build-production`)
+ * Lossless Optimisation (if `./node_modules/.bin/gulp build --production`)
 * Fonts
  * Compiling
-* Browser Sync
+* Browser Sync (if `./node_modules/.bin/gulp --dev`)
  * CSS Injecting
  * JS Auto reload page
 
@@ -61,3 +61,4 @@ Bower is a Front-End package manager.
 
 ## Dependencies
 * [bower](https://www.npmjs.com/package/bower)
+* [gulp-bower](https://www.npmjs.com/package/gulp-bower)
