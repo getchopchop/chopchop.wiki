@@ -11,7 +11,7 @@
 - [Developer Tools][3]
 - Browser Support
 
-## Global
+## [Global](global)
 - Color
 - Logo
 - Typography
