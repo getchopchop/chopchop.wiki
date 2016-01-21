@@ -13,9 +13,9 @@
 
 ## [Global](global)
 - [Color] (global#color)
-- Logo
-- Typography
-- Variable
+- [Logo] (global#logo)
+- [Typography] (global#typography)
+- [Variable] (global#variable)
 - Grid
 - Layout
 
