@@ -1,0 +1,32 @@
+# Grid
+
+## Grid Mixin
+Grid mixins are a collection of functions to allow you to create custom grids or layouts. These mixins are used to create the ultility grid and layout classes. Please check these before creating a custom grid.
+
+### Grid
+
+The grid mixin is used to initiate a grid. You must use `@include grid;` to create a grid or layout. This should be added to the grid container.
+
+### Grid Up
+
+Adding this to the grid container will equally divide all direct descendants. You can pass through any numeric whole number, such as `@include grid-up(3);` or `@include grid-up(4);`.
+
+### Grid Gutter
+
+Gutters can be added to the grid container using @include grid-gutter;. By default it will use the global gutter variable set in the vars file. If you wish for it to be different you can pass through a pixel, em, rem or percentage value by using `@include grid-gutter(20px);` or `@include grid-gutter(5em);`.
+
+### Grid Col
+
+Grid columns adds a specific width to a direct descendant of the grid container. Unlike the other examples, this should be applied to a child element using `@include grid-col(25%);`. If you’re using this, it is likely you’ll need to apply `@include grid-col();` to every direct descendant of the grid.
+
+### Grid Center
+
+By default grids will left align. This is important for grids where items are equally distributed, such as a product listing. If there is an odd number of items you want the remainder to sit on the left. If you wish to centre them instead you can use `@include grid-center();`.
+
+### Grid reverse
+
+If you wish to reserve a grid layout you can use `@include grid-reverse;`. This could be useful for quickly flipping layouts around.
+
+### Grid with media queries
+
+The advantage of using mixins is you can include them inside any media query. This means we can completely customise how a grid appears at each breakpoint.
