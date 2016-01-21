@@ -30,3 +30,11 @@ If you wish to reserve a grid layout you can use `@include grid-reverse;`. This 
 ### Grid with media queries
 
 The advantage of using mixins is you can include them inside any media query. This means we can completely customise how a grid appears at each breakpoint.
+
+---
+
+## Grid Utility
+
+The grid utility provides a selection of classes to create predefined, equally divided layouts. They use the mixin grid. You can great grid layouts from two to six columns. To create a grid, apply the class of `.g-two-up` up to `.g-six-up` to the parent div.
+
+There is a separate class to apply a gutter `.g-gutter`. The gutter is set as a global variable inside the variables file. Changing this global variable will effect both the grid and layout utility. You can reverse a grid by using `.g-reverse`.
