@@ -56,7 +56,7 @@
 ## JavaScript
 - [Toggles][4]
 
-[1]:	about-chop-chop
+[1]:	introduction
 [2]:	build-tools
 [3]:	developer-tools
 [4]:	js-toggles
