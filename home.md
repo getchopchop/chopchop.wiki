@@ -12,7 +12,7 @@
 - Browser Support
 
 ## [Global](global)
-- Color
+- [Color](global#color)
 - Logo
 - Typography
 - Variable
