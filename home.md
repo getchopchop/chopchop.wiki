@@ -4,13 +4,13 @@
 
 ## Getting Started
 - [Introduction][1]
-- [Build Tools][2]
-- [Best Practices][3]
-- [Developer Tools][4]
-- [Browser Support][5]
-- Contributing
+- [Best Practices][2]
+- [Browser Support][3]
+- [Build Tools][4]
+- [Developer Tools][5]
+- [Contributing][6]
 
-## [Global](global)
+## [Global][7]
 - [Color] (global#color)
 - [Logo] (global#logo)
 - [Typography] (global#typography)
@@ -53,11 +53,13 @@
 - Accordions & Tabs
 
 ## JavaScript
-- [Toggles][6]
+- [Toggles][8]
 
 [1]:	introduction
-[2]:	build-tools
-[3]:	best-practices
-[4]:	developer-tools
-[5]:	browser-support
-[6]:	js-toggles
+[2]:	best-practices
+[3]:	browser-support
+[4]:	build-tools
+[5]:	developer-tools
+[6]:	contributing
+[7]:	global
+[8]:	js-toggles
