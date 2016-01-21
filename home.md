@@ -15,8 +15,8 @@
 - [Logo] (global#logo)
 - [Typography] (global#typography)
 - [Variable] (global#variable)
-- Grid
-- Layout
+- [Grid] (grid)
+-[Breakpoint] (breakpoint)
 
 ## Atoms
 - Blockquote
