@@ -4,8 +4,7 @@
 ## Color
 The color swatches are automatically generated from the colours section in the variables sass file. They include a set of greys and a set of common social media colors.
 
-#### Warning!
-Do not change the comments in the variables file or else it will break the auto generation.
+> **Warning!** Do not change the comments in the variables file or else it will break the auto generation.
 
 ---
 
@@ -27,8 +26,7 @@ This page is a dump of dummy content to give you an idea on how the font is beha
 ## Variable
 Here we read in the entire `_var.scss` file and dump it on the page for reference. No need to edit this.
 
-#### Warning!
-Do not change the comments in the variables file or else it will break the auto generation.
+> **Warning!** Do not change the comments in the variables file or else it will break the auto generation.
 
 ---
 
