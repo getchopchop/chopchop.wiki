@@ -10,11 +10,11 @@
 - [Browser Support][5]
 - Contributing
 
-## Global
-- Color
-- Logo
-- Typography
-- Variable
+## [Global](global)
+- [Color] (global#color)
+- [Logo] (global#logo)
+- [Typography] (global#typography)
+- [Variable] (global#variable)
 - Grid
 - Layout
 
