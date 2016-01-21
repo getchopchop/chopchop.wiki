@@ -38,7 +38,7 @@ BEM – meaning block, element, modifier – is a front-end naming methodology t
 
 The naming convention follows this pattern:
 
-```html
+```css
 .block {}
 .block__element {}
 .block--modifier {}
