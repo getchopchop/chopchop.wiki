@@ -1,15 +1,14 @@
 # Chop Chop
 
 ## About
-- [About Chop Chop][1]
-- Contributing
 
 ## Getting Started
-- Introduction
+- [Introduction][1]
 - [Build Tools][2]
-- Best Practices
-- [Developer Tools][3]
-- Browser Support
+- [Best Practices][3]
+- [Developer Tools][4]
+- [Browser Support][5]
+- Contributing
 
 ## Global
 - Color
@@ -54,9 +53,11 @@
 - Accordions & Tabs
 
 ## JavaScript
-- [Toggles][4]
+- [Toggles][6]
 
 [1]:	introduction
 [2]:	build-tools
-[3]:	developer-tools
-[4]:	js-toggles
+[3]:	best-practices
+[4]:	developer-tools
+[5]:	browser-support
+[6]:	js-toggles
