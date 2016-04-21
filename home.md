@@ -6,9 +6,8 @@
 - [Introduction][1]
 - [Best Practices][2]
 - [Browser Support][3]
-- [Build Tools][4]
-- [Developer Tools][5]
-- [Contributing][6]
+- [Developer Tools][4]
+- [Contributing][5]
 
 ## [Global][7]
 - [Color] (global#color)
