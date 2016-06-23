@@ -1,4 +1,4 @@
-# Grid
+# Mixins
 
 ## Grid Mixin
 Grid mixins are a collection of functions to allow you to create custom grids or layouts. These mixins are used to create the ultility grid and layout classes. Please check these before creating a custom grid.
