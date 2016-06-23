@@ -1,4 +1,6 @@
-# Toggles
+# JavaScript
+
+## Toggles
 
 Toggles are a javascript library of `data-cc-toggle` attributes that allow you to turn things on and off (or activate and deactivate). No CSS classes are required for the library to work. They can be used for accordions, tabs, modals, drawers and more bespoke integrations.
 
@@ -6,10 +8,10 @@ During this document we will refer to triggers and target elements. Triggers are
 
 When the target elements are activated, the class `is-active` is applied. Chop Chop supplies CSS for accordions, tabs, modals and drawers to display the content. More bespoke integrations will require custom CSS.
 
-## How to use
+### How to use
 To use toggles you must include `chopchop.lib.js` to your page. You must then initiate it using the following code:
 
-## How to initialise
+### How to initialise
 ```js
 (function() {
     // Initialise all of chop chop
@@ -29,24 +31,24 @@ Or, to initalise just the toggles:
 })();
 ```
 
-## Triggers
+### Triggers
 Options available for triggers:
  * `data-cc-action`: a value of `activate`, `deactivate` or `toggle`. Toggle represents `activate` if the target is already deactivated and `deactivate` if the target is already activated.
  * `data-cc-target`: the id of target element that the action specified in `data-cc-action` should be applied to.
  * `data-cc-trigger-on`: a value of `direct-only`, `indirect-only` or `both` (the default). If `direct-only` is specified, only direct clicks on the element itself (not on one of its children) will trigger the action. Similarly, `indirect-only` will only cause this action to happen if the element is indirectly clicked (via one of its children).
 
-## Target elements:
+### Target elements:
  * `id`: The unique identifier used in `data-cc-target` on triggers
  * `data-cc-cascade`: One or multiple (comma-separated) ids of other elements that any actions performed on this element should be forwarded onto. An example usage could be a modal window also activating an overlay.
 
-## Simple Toggle Example
+### Simple Toggle Example
 
 ```html
 <a data-cc-action="toggle" data-cc-target="moose" id="the-cc-trigger">Trigger</a>
 <div id="moose" data-cc-cascade="the-cc-trigger">Content</div>
 ```
 
-## Tab Example
+### Tab Example
 
 ```html
 <div class="tabs">
@@ -71,7 +73,7 @@ Options available for triggers:
 </div>
 ```
 
-## Accordion Example
+### Accordion Example
 Markup is the same as tabs for the js to hook into. The classes are changed for styling purposes only.
 
 ```html
@@ -97,7 +99,7 @@ Markup is the same as tabs for the js to hook into. The classes are changed for 
 </div>
 ```
 
-## Drawer Example
+### Drawer Example
 
 ```html
 <a href="#" data-cc-target="drawer-right" data-cc-action="activate">Right drawer</a>
@@ -111,7 +113,7 @@ Markup is the same as tabs for the js to hook into. The classes are changed for 
 </div>
 ```
 
-## Modal Example
+### Modal Example
 
 ```html
 <a href="#" data-cc-action="activate" data-cc-target="modal-tab-1">Open modal tab 1</a>
@@ -134,7 +136,7 @@ Markup is the same as tabs for the js to hook into. The classes are changed for 
 </div>
 ```
 
-## jQuery Hooks
+### jQuery Hooks
 Here the example is pointing to a search div inside a modal element.
 ```js
 // Activate
