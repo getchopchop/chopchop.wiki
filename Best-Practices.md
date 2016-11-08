@@ -1,6 +1,4 @@
-# Best Practices
-
-### Templates
+## Templates
 Templates mostly focus on content structure (such as character length, image size, etc) rather than the actual content.
 
 ## BEM
