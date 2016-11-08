@@ -27,3 +27,12 @@ Grabs a random entry from the blog-titles object in the blog-titles.yml file in 
 ```php
 <?php printData('blog-title'); ?>
 ```
+
+Loop through prices and show a discounted amount.
+```php
+<?php for($i=0; $i<10; $i++) : ?>
+    Was: &pound;<?php printData('price', $i); ?>
+    Now: &pound;<?php echo getData('price', $i) * .8; ?>
+    Save &pound;<?php echo getData('price', $i) * .2; ?>
+<?php endif; ?>
+```
