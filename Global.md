@@ -15,7 +15,3 @@ You will also need to create a placeholder image that will be loaded on your web
 
 ## Typography
 This page is a dump of dummy content to give you an idea on how the font is behaving and to amend sizing and spacing on headings, and content.
-
----
-
-## Grid
