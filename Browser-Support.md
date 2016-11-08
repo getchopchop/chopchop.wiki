@@ -1,5 +1,3 @@
-# Browser Support
-
 ## What is Browser Support?
 [Define browser support](https://www.iweb.co.uk/2016/11/what-is-browser-support/)
 
