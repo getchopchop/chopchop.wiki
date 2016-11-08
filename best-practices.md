@@ -37,8 +37,6 @@ We use the following prefixes:
 
 - `u-` stands for utilities. You will find the CSS for all these classes inside the utility folder. These are single function classes and are designed to override any other styles. This means that many utilities have `!important` declared. Examples include colours, responsive images, containers and lists.
 - `g-` stands for grids.
-- `l-` stand for layouts.
-- `o-` stand for organisms.
 
 [Here is a good resource about namespaces][3]. We don’t use them all but the logic behind them is the same.
 
