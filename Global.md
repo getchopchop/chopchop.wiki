@@ -20,6 +20,7 @@ This page is a dump of dummy content to give you an idea on how the font is beha
 
 ## Variable
 Here we read in the entire `_var.scss` file and dump it on the page for reference. No need to edit this.
+
 ---
 
 ## Grid
