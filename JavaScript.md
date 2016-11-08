@@ -1,5 +1,3 @@
-# JavaScript
-
 ## Toggles
 
 Toggles are a javascript library of `data-cc-toggle` attributes that allow you to turn things on and off (or activate and deactivate). No CSS classes are required for the library to work. They can be used for accordions, tabs, modals, drawers and more bespoke integrations.
