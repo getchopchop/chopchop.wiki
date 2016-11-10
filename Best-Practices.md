@@ -1,6 +1,3 @@
-## Templates
-Templates mostly focus on content structure (such as character length, image size, etc) rather than the actual content.
-
 ## BEM
 BEM – meaning block, element, modifier – is a front-end naming methodology thought up by the guys at Yandex. It is a smart way of naming your CSS classes to give them more transparency and meaning to other developers. They are far more strict and informative, which makes the BEM naming convention ideal for teams of developers on larger projects that might last a while.
 
@@ -37,3 +34,8 @@ We use the following prefixes:
 [1]:	http://patternlab.io/about.html
 [2]:	http://csswizardry.com/2013/01/mindbemding-getting-your-head-round-bem-syntax/
 [3]:	http://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/
+
+----
+
+## Templates
+Templates mostly focus on content structure (such as character length, image size, etc) rather than the actual content.
