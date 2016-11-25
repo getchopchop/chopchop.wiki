@@ -6,9 +6,7 @@ So to do this firstly make sure you have master checked out and updated locally 
 
 Then the command to run the publish script is:
 
-`
-./publish chopchop.gareth.dyn.iweb.co.uk
-`
+`./publish chopchop.gareth.dyn.iweb.co.uk`
 
 This could also be an ip address.
 
