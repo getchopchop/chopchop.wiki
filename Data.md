@@ -5,27 +5,27 @@ Any template can import data. Data is stored in the `/data/` folder. It uses YAM
 To grab a random entry from a file you can simply use the `printData()` function to reference the file. Here is a demo that grabs a random title from `/data/blog-titles.yml`. The first variable entered into `printData` is always the name of the file.
 
 ```php
-<?php printData('blog-title'); ?>
+<?php printData('title'); ?>
 ```
 
 ## More complex usage
 
 ### Specific entries
 
-If you wish to retrieve a specific entry you can reference a number for that entry. For example if you wish to grab the second entry in `/data/blog-titles.yml` you can do the following:
+If you wish to retrieve a specific entry you can reference a number for that entry. For example if you wish to grab the second entry in `/data/titles.yml` you can do the following:
 
 ```php
-<?php printData('blog-title', 1); ?>
+<?php printData('title', 1); ?>
 ```
 
 Note that entries start at 0.
 
 ### Global grabbing entries
 
-Instead of referencing the a number value you can also grab entries using a variable name. These can be set in any file but `/data/global.yml` has examples of how to do this. To grab the site name you can do:
+Instead of referencing the a number value you can also grab entries using a variable name. These can be set in any file but `/data/company.yml` has examples of how to do this. To grab the site name you can do:
 
 ```php
-<?php printData('global', 'site-name'); ?>
+<?php printData('company', 'name'); ?>
 ```
 
 ### Storing multiple sets in one file
