@@ -1,1 +1,1 @@
-Welcome to the chopchop wiki!
+#[Welcome](https://github.com/getchopchop/chopchop/wiki/Welcome)
