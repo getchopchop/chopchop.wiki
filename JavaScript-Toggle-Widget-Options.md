@@ -108,3 +108,50 @@ options: string
 default: true
 options: boolean(true/false)
 ```
+
+***
+
+## Methods
+
+As we use jQuery UI we have access to all of the libraries methods as wells as some of our own: https://api.jqueryui.com/jquery.widget/
+
+####`activate`
+```js
+$('.modal').data('chopchop-toggle').activate();
+```
+
+####`deactivate`
+```js
+$('.modal').data('chopchop-toggle').deactivate();
+```
+
+####`toggle`
+
+```js
+$('.modal').data('chopchop-toggle').toggle();
+```
+
+####`is-active`
+
+```js
+$('.modal').data('chopchop-toggle').isActive();
+```
+
+***
+
+## Events
+
+####`activate`
+
+This event fires when the `activate` method is called and the element is made visible to the user.
+
+
+####`deactivate`
+
+This fires when the `deactivate` method is called and the element is hidden from the user.
+
+```js
+$('#overlay').on('toggleactivate', function(){
+    // run something...
+});
+```
