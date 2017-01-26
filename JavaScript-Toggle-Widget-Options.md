@@ -30,7 +30,7 @@ Add any of the following to the HTML.
 $('.selector').toggle();
 ```
 
-##### Please Note:
+>##### Please Note:
 **An instance of the toggle widget gets created for every element in the target chain. You cannot use any of the methods before the toggle widget has been created. If you need to access the toggle widget on an element that is part of the chain on another element, then before the parent element has been instantiated you will get an error.**
 
 ***
