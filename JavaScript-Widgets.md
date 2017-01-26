@@ -10,4 +10,4 @@ To use toggles you must include the following files on your page.
 
 ### Cascading Options
 
-Any option that is passed in when initialising the widget via javascript can be overridden on the local element level. (All `data-` attributes will always override any options set via javascript).
+Any option that is passed in when initialising the widgets via javaScript can be overridden on the local element level. (All `data-cc-` attributes will always override any options set via javaScript).
