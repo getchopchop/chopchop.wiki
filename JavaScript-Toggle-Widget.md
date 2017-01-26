@@ -9,6 +9,8 @@ default: 'toggle'
 options: 'toggle', 'activate', 'deactivate'
 ```
 
+***
+
 ### Target
 
 `target` a CSS selector.
