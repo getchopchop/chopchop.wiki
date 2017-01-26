@@ -31,7 +31,7 @@ $('.selector').toggle();
 ```
 
 >##### Please Note:
-**An instance of the toggle widget gets created for every element in the target chain. If the widget is not created using any of the default selectors outlined above, it will not be available until it is instantiated in this manner.**
+**An instance of the toggle widget gets created for every element in the target chain. If the widget is not created using any of the default selectors outlined above, it will not be available until it is instantiated as part of a chain.**
 
 ***
 
