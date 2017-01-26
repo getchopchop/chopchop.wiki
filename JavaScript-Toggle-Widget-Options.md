@@ -32,6 +32,8 @@ $('.selector').toggle();
 
 ***
 
+## Options
+
 ### Action
 
 `toggle` switches back and forth between `activate` and `deactivate` applies `is-active` to `target`.
