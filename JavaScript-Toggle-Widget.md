@@ -20,6 +20,8 @@ default: ''
 options: jQuery selector
 ```
 
+***
+
 ### Target Callback
 
 `target-callback` is for when you need to call back to a selector but not have the selector cascade to its target. It allows a selector to be chained, without it having its targets or cascades also called. Most useful for group items to call back to a button or link.
@@ -28,6 +30,8 @@ options: jQuery selector
 default: ''
 options: jQuery selector
 ```
+
+***
 
 ### Trigger
 
@@ -38,6 +42,8 @@ default: 'click'
 options: accepts any javascript event, e.g. `mouseenter`, `mouseleave`
 ```
 
+***
+
 ### Trigger Type
 
 `trigger-type` only activate if on element itself, not descendant. Example usage on `.modal` pattern. Prevents bubbling issue.
@@ -47,6 +53,8 @@ default: 'all'
 options: 'all', 'direct-only'
 ```
 
+***
+
 ### Group
 
 `group` is an arbitrary value that relates elements together. This is useful on `.accordion` or `.tabs` patterns.
@@ -55,6 +63,8 @@ options: 'all', 'direct-only'
 default: ''
 options: string
 ```
+
+***
 
 ### Stateful
 
