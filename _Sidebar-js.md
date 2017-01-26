@@ -1,1 +1,0 @@
-[Widgets](https://github.com/getchopchop/chopchop/wiki/JavaScript-Widgets)
