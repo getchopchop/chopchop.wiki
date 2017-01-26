@@ -1,1 +1,1 @@
-- [js](https://github.com/getchopchop/chopchop/wiki/Welcome)
+[Widgets](https://github.com/getchopchop/chopchop/wiki/JavaScript-Widgets)
