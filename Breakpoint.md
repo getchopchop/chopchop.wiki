@@ -1,4 +1,3 @@
-## Breakpoint
 We use a mixin to write our media queries this is so that we can pass a variable through and easily update the breakpoints through the `_var.scss` file.
 
 
