@@ -36,6 +36,9 @@ $screens: (
   @include breakpoint(screen(md) screen(lg)) {
     background-color: red;
   }
+  @include breakpoint(max-width screen(xs, max)) {
+      border-bottom: 1px solid green;
+  }
 }
 ```
 
