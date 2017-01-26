@@ -134,7 +134,7 @@ $('.modal').data('chopchop-toggle').deactivate();
 $('.modal').data('chopchop-toggle').toggle();
 ```
 
-####`is-active`
+####`isActive`
 
 ```js
 $('.modal').data('chopchop-toggle').isActive();
