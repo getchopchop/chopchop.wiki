@@ -114,6 +114,20 @@ options: boolean(true/false)
 
 ***
 
+### Keyboard
+
+Add the attribute `data-cc-toggle-keyboard-close="true"` to elements to support keyboard closing
+The keyboard `keyCode` can also be overridden using `data-cc-toggle-keyboard-close-key-code="27"`.
+
+When instantiating with javascript, use option keys `keyboardClose`, and `keyboardCloseKeyCode`.
+
+```js
+default: false
+options: boolean(true/false)
+```
+
+***
+
 ## Methods
 
 As we use jQuery UI we have access to all of the libraries methods as wells as some of our own: https://api.jqueryui.com/jquery.widget/
