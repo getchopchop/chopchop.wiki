@@ -162,13 +162,18 @@ $('.modal').data('chopchop-toggle').isActive();
 
 This event fires when the `activate` method is called and the element is made visible to the user.
 
+```js
+$('#overlay').on('toggleactivate', function(){
+    // run something...
+});
+```
 
 ####`deactivate`
 
 This fires when the `deactivate` method is called and the element is hidden from the user.
 
 ```js
-$('#overlay').on('toggleactivate', function(){
+$('#overlay').on('toggledeactivate', function(){
     // run something...
 });
 ```
